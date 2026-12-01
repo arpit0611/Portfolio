@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arpit Sheel’s campus placement portfolio, featuring data analysis and web development projects.">
+<title>Arpit Sheel | Portfolio</title>
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
+</script>
+<style>
+:root{color-scheme:light;--bg:#f8faf9;--surface:#fff;--ink:#162620;--muted:#52645b;--accent:#17644f;--tint:#e9f3ee;--line:#dce7e1;--dark:#163b30}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101916;--surface:#18241f;--ink:#edf6f0;--muted:#aec1b6;--accent:#a0dec2;--tint:#22392f;--line:#32473d;--dark:#203d32}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 3rem));margin:auto}.skip{position:absolute;left:1rem;top:-5rem}.skip:focus{top:1rem;z-index:5;background:var(--surface)}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.5rem}.brand{font-weight:750;color:var(--ink);text-decoration:none;white-space:nowrap}.nav-links,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}.nav-links a{padding:.35rem .6rem;text-decoration:none;color:var(--muted)}button,.button{border:1px solid var(--line);border-radius:.6rem;background:var(--surface);color:var(--ink);padding:.65rem .9rem;font:inherit;font-size:.9rem;font-weight:650;text-decoration:none;cursor:pointer}.button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:clamp(2rem,7vw,6rem);padding:clamp(3rem,8vw,6rem) 0}.portrait{width:100%;display:block;aspect-ratio:1;display:grid;place-items:center;color:var(--accent);font:500 clamp(4rem,10vw,7rem)/1 Georgia,serif;border-radius:1.25rem;background:var(--tint)}.eyebrow,.meta{color:var(--accent);font-size:.875rem;font-weight:650}.eyebrow{letter-spacing:.08em;text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3.5rem,8vw,6.4rem);line-height:.98;letter-spacing:-.065em;margin:.65rem 0 1rem}h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.045em;line-height:1.1;margin-bottom:1.5rem}h3{font-size:1.15rem;line-height:1.3}.roles{font-size:clamp(1.15rem,3vw,1.55rem);font-weight:650}.summary{color:var(--muted);margin:1rem 0 1.5rem;max-width:59ch}
+.section{border-top:1px solid var(--line);padding:clamp(2.5rem,6vw,4rem) 0}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.track{display:grid;gap:.85rem;align-content:start}.track>h3{display:flex;gap:.65rem;align-items:center}.track>h3::before{content:'';width:.7rem;height:.7rem;background:var(--accent);border-radius:2px}.card{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.3rem;display:grid;gap:.65rem}.project{grid-template-rows:auto auto 1fr auto;min-height:13rem}.project p,.cert small,.school p{color:var(--muted)}.project a{width:fit-content;font-weight:650}.project img{width:100%;border-radius:.55rem}.tags{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;list-style:none;margin:0}.tags li{background:var(--tint);color:var(--accent);border-radius:.4rem;padding:.24rem .55rem;font-size:.875rem}.cert{display:grid;gap:.75rem;padding:0;margin:0;list-style:none}.cert li{border-bottom:1px solid var(--line);padding-bottom:.55rem}.cert small{display:block}.contact{background:var(--dark);color:#fff;border-radius:1rem;padding:clamp(1.5rem,5vw,3rem);margin-bottom:2rem}.contact h2{margin-bottom:1rem}.contact a{color:#e1f8ed;overflow-wrap:anywhere}.contact .actions{gap:1rem}.foot{color:var(--muted);padding-bottom:2rem;font-size:.9rem}
+@media(max-width:720px){.wrap{width:calc(100% - 2rem)}.hero{grid-template-columns:1fr;gap:1.75rem}.portrait{width:min(100%,18rem);grid-row:1}.columns{grid-template-columns:1fr}.desktop-link{display:none}.nav-links a{padding:.25rem}.project{min-height:auto}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main">Arpit Sheel</a><div class="nav-links"><a href="#projects">Projects</a><a class="desktop-link" href="#skills">Skills</a><a class="desktop-link" href="#contact">Contact</a><button type="button" id="theme">Dark mode</button></div></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="name">
+<div><p class="eyebrow">NIT Agartala · Class of 2027</p><h1 id="name">Arpit Sheel</h1><p class="roles">Data Analyst · Full-Stack Developer</p><p class="summary">I’m a B.Tech student in Biotechnology and Biochemical Engineering. I use Python and SQL to explore data and answer questions about retail sales and Google Play Store apps. I also build responsive web apps with React, including a task manager and a movie discovery app.</p>
+<div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="https://chatgpt.com/library?file_id=libfile_e01040f3c994819195d4fad320527038&amp;account_id=personal">Data Analyst résumé</a><a class="button" href="assets/Arpit_Resume_.pdf" download="Arpit_Sheel_Full_Stack_Resume.pdf">Full-Stack résumé</a></div></div>
+<div class="portrait" aria-hidden="true">AS</div>
+</section>
+<section class="section" id="projects"><h2>Selected projects</h2><div class="columns">
+<div class="track"><h3>Data Analysis</h3>
+<article class="card project"><h3>Retail Sales Analysis</h3><div class="meta">Python · pandas · Matplotlib</div><p>Analyzed 1,000 retail transactions to compare monthly sales, product categories, and customer payment preferences.</p><a href="https://github.com/arpit0611/Retail-sales-analysis">View repository</a></article>
+<article class="card project"><h3>Google Play Store Analysis</h3><div class="meta">Python · pandas · Plotly · Matplotlib</div><p>Explored thousands of apps to compare categories and free versus paid apps, and visualized how price and app size relate to ratings.</p><a href="https://github.com/arpit0611/Analyzing-Google-Play-Store-Apps-with-Python">View repository</a></article></div>
+<div class="track"><h3>Web Development</h3>
+<article class="card project" id="taskflow"><h3>TaskFlow</h3><div class="meta">React · JavaScript · Vite · localStorage</div><p>A responsive task manager for adding, completing, deleting, and filtering tasks. It updates progress as tasks change and saves tasks and theme settings in the browser.</p><span class="meta">Local project</span></article>
+<article class="card project" id="flickfinder"><h3>FlickFinder</h3><div class="meta">React · JavaScript · TMDB API</div><p>A movie discovery app with debounced search, movie detail pages, and a watchlist that persists between visits.</p><span class="meta">In progress · Local project</span></article></div>
+</div></section>
+<section class="section" id="skills"><h2>Technical skills</h2><div class="columns">
+<div class="card"><h3>Data Analysis</h3><ul class="tags"><li>Python</li><li>SQL</li><li>pandas</li><li>Excel</li><li>Power BI</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>PostgreSQL</li><li>SQLite</li><li>Data Cleaning</li><li>Exploratory Data Analysis</li><li>Data Visualization</li></ul></div>
+<div class="card"><h3>Web Development</h3><ul class="tags"><li>React</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Redux Toolkit</li><li>Git</li><li>Responsive Design</li><li>Accessibility</li><li>State Management</li><li>REST API Integration</li></ul></div>
+</div></section>
+<section class="section" aria-label="Education and certifications"><div class="columns">
+<div class="school"><h2>Education</h2><h3>National Institute of Technology, Agartala</h3><p>B.Tech in Biotechnology and Biochemical Engineering</p><p>2023–2027 · CGPA 7.67/10</p></div>
+<div><h2>Certifications</h2><ul class="cert"><li>The Data Analyst Course: Complete Data Analyst Bootcamp<small>365 Careers · Udemy</small></li><li>Build Responsive Real-World Websites with HTML and CSS<small>Jonas Schmedtmann · Udemy</small></li><li>React – The Complete Guide<small>Maximilian Schwarzmüller · Udemy</small></li><li>FLY-Scholar Program<small>The Competitiveness Mindset Institute</small></li></ul></div></div></section>
+<section class="contact" id="contact"><h2>Get in touch</h2><div class="actions"><a href="mailto:arpitsheel801@gmail.com">arpitsheel801@gmail.com</a><a href="https://github.com/arpit0611">GitHub</a><a href="https://www.linkedin.com/in/arpit-sheel-27463a266/">LinkedIn</a></div></section>
+<footer class="foot">Arpit Sheel</footer>
+</main>
+<script>
+const root = document.documentElement;
+const themeButton = document.querySelector('#theme');
+function updateThemeButton() {
+  themeButton.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode';
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch {}
+  updateThemeButton();
+});
+updateThemeButton();
+</script>
+</body>
+</html>
